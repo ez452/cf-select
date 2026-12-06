@@ -1,14 +1,14 @@
 {
   "version": "v2",
-  "updated": "2026-12-06 12:11:51 CST",
-  "candidates": 68,
+  "updated": "2026-12-06 21:48:16 CST",
+  "candidates": 64,
   "tested": 60,
-  "verified": 50,
-  "unverified": 10,
+  "verified": 55,
+  "unverified": 5,
   "top": [
     {
-      "ip": "104.16.80.253",
-      "colo": "DFW",
+      "ip": "104.16.102.233",
+      "colo": "SJC",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -16,8 +16,8 @@
       "weight": 9
     },
     {
-      "ip": "104.16.98.59",
-      "colo": "DFW",
+      "ip": "104.16.168.192",
+      "colo": "SJC",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -25,8 +25,35 @@
       "weight": 9
     },
     {
-      "ip": "149.210.243.176",
-      "colo": "AMS",
+      "ip": "104.18.90.108",
+      "colo": "SJC",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "104.19.7.180",
+      "colo": "SJC",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "104.19.95.185",
+      "colo": "SJC",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "144.217.92.9",
+      "colo": "YUL",
       "source_count": 1,
       "sources": [
         "cmliu"
@@ -34,8 +61,17 @@
       "weight": 9
     },
     {
-      "ip": "152.42.194.191",
-      "colo": "SIN",
+      "ip": "144.31.170.4",
+      "colo": "VNO",
+      "source_count": 1,
+      "sources": [
+        "cmliu"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "161.35.175.73",
+      "colo": "LHR",
       "source_count": 1,
       "sources": [
         "cmliu"
@@ -44,7 +80,7 @@
     },
     {
       "ip": "162.159.128.113",
-      "colo": "DFW",
+      "colo": "SJC",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -53,43 +89,7 @@
     },
     {
       "ip": "162.159.128.34",
-      "colo": "DFW",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "162.159.128.41",
-      "colo": "DFW",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "162.159.128.90",
-      "colo": "DFW",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "162.159.160.235",
-      "colo": "DUB",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "162.159.246.227",
-      "colo": "DFW",
+      "colo": "SJC",
       "source_count": 1,
       "sources": [
         "cfyes"
