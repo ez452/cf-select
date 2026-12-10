@@ -1,14 +1,23 @@
 {
   "version": "v2",
-  "updated": "2026-12-10 09:36:26 CST",
-  "candidates": 73,
+  "updated": "2026-12-10 19:28:55 CST",
+  "candidates": 64,
   "tested": 60,
-  "verified": 51,
-  "unverified": 9,
+  "verified": 53,
+  "unverified": 7,
   "top": [
     {
-      "ip": "104.19.31.55",
-      "colo": "DFW",
+      "ip": "104.168.132.109",
+      "colo": "SEA",
+      "source_count": 1,
+      "sources": [
+        "cmliu"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "104.19.117.225",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -16,8 +25,8 @@
       "weight": 9
     },
     {
-      "ip": "104.19.42.237",
-      "colo": "DFW",
+      "ip": "104.19.37.217",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -25,8 +34,8 @@
       "weight": 9
     },
     {
-      "ip": "104.21.107.57",
-      "colo": "DFW",
+      "ip": "104.19.38.0",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -34,8 +43,8 @@
       "weight": 9
     },
     {
-      "ip": "104.21.213.63",
-      "colo": "DFW",
+      "ip": "104.19.89.237",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -43,8 +52,8 @@
       "weight": 9
     },
     {
-      "ip": "104.25.7.145",
-      "colo": "DFW",
+      "ip": "104.27.37.163",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -52,8 +61,8 @@
       "weight": 9
     },
     {
-      "ip": "159.223.88.166",
-      "colo": "SIN",
+      "ip": "142.93.164.200",
+      "colo": "FRA",
       "source_count": 1,
       "sources": [
         "cmliu"
@@ -62,7 +71,7 @@
     },
     {
       "ip": "162.159.128.113",
-      "colo": "DFW",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -71,7 +80,7 @@
     },
     {
       "ip": "162.159.128.34",
-      "colo": "DFW",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -80,16 +89,7 @@
     },
     {
       "ip": "162.159.128.41",
-      "colo": "DFW",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "162.159.128.90",
-      "colo": "DFW",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
