@@ -1,14 +1,14 @@
 {
   "version": "v2",
-  "updated": "2026-12-10 19:28:55 CST",
-  "candidates": 64,
+  "updated": "2026-12-11 03:57:49 CST",
+  "candidates": 63,
   "tested": 60,
-  "verified": 53,
-  "unverified": 7,
+  "verified": 52,
+  "unverified": 8,
   "top": [
     {
-      "ip": "104.168.132.109",
-      "colo": "SEA",
+      "ip": "103.85.113.213",
+      "colo": "ARN",
       "source_count": 1,
       "sources": [
         "cmliu"
@@ -16,8 +16,8 @@
       "weight": 9
     },
     {
-      "ip": "104.19.117.225",
-      "colo": "IAD",
+      "ip": "104.16.0.210",
+      "colo": "LAX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -25,8 +25,8 @@
       "weight": 9
     },
     {
-      "ip": "104.19.37.217",
-      "colo": "IAD",
+      "ip": "104.19.0.95",
+      "colo": "LAX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -34,8 +34,8 @@
       "weight": 9
     },
     {
-      "ip": "104.19.38.0",
-      "colo": "IAD",
+      "ip": "104.19.58.79",
+      "colo": "LAX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -43,8 +43,8 @@
       "weight": 9
     },
     {
-      "ip": "104.19.89.237",
-      "colo": "IAD",
+      "ip": "104.19.87.177",
+      "colo": "LAX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -52,17 +52,26 @@
       "weight": 9
     },
     {
-      "ip": "104.27.37.163",
-      "colo": "IAD",
+      "ip": "138.124.26.228",
+      "colo": "HEL",
       "source_count": 1,
       "sources": [
-        "cfyes"
+        "cmliu"
       ],
       "weight": 9
     },
     {
-      "ip": "142.93.164.200",
-      "colo": "FRA",
+      "ip": "152.53.31.199",
+      "colo": "IAD",
+      "source_count": 1,
+      "sources": [
+        "cmliu"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "152.69.200.216",
+      "colo": "KIX",
       "source_count": 1,
       "sources": [
         "cmliu"
@@ -71,7 +80,7 @@
     },
     {
       "ip": "162.159.128.113",
-      "colo": "IAD",
+      "colo": "LAX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -80,16 +89,7 @@
     },
     {
       "ip": "162.159.128.34",
-      "colo": "IAD",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "162.159.128.41",
-      "colo": "IAD",
+      "colo": "LAX",
       "source_count": 1,
       "sources": [
         "cfyes"
