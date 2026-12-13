@@ -1,14 +1,14 @@
 {
   "version": "v2",
-  "updated": "2026-12-13 11:03:58 CST",
-  "candidates": 75,
+  "updated": "2026-12-13 18:11:10 CST",
+  "candidates": 64,
   "tested": 60,
   "verified": 51,
   "unverified": 9,
   "top": [
     {
-      "ip": "104.16.116.185",
-      "colo": "ATL",
+      "ip": "104.18.120.243",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -16,8 +16,8 @@
       "weight": 9
     },
     {
-      "ip": "104.17.91.241",
-      "colo": "ATL",
+      "ip": "104.18.73.85",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -25,8 +25,8 @@
       "weight": 9
     },
     {
-      "ip": "104.18.78.73",
-      "colo": "ATL",
+      "ip": "104.18.96.251",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -34,8 +34,8 @@
       "weight": 9
     },
     {
-      "ip": "104.19.201.66",
-      "colo": "ATL",
+      "ip": "104.19.55.88",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -43,35 +43,26 @@
       "weight": 9
     },
     {
-      "ip": "104.19.248.74",
-      "colo": "ATL",
+      "ip": "149.154.157.213",
+      "colo": "FRA",
       "source_count": 1,
       "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "162.159.128.113",
-      "colo": "ATL",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "162.159.128.34",
-      "colo": "ATL",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
+        "cmliu"
       ],
       "weight": 9
     },
     {
       "ip": "162.159.136.175",
-      "colo": "ATL",
+      "colo": "IAD",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "162.159.138.20",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -80,6 +71,15 @@
     },
     {
       "ip": "162.159.160.163",
+      "colo": "DUB",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "162.159.160.18",
       "colo": "DUB",
       "source_count": 1,
       "sources": [
