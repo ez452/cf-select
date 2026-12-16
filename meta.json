@@ -1,13 +1,22 @@
 {
   "version": "v2",
-  "updated": "2026-12-16 18:16:00 CST",
-  "candidates": 70,
+  "updated": "2026-12-16 23:31:08 CST",
+  "candidates": 72,
   "tested": 60,
-  "verified": 52,
-  "unverified": 8,
+  "verified": 53,
+  "unverified": 7,
   "top": [
     {
-      "ip": "104.16.152.79",
+      "ip": "104.16.3.133",
+      "colo": "MSP",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "104.17.135.112",
       "colo": "ORD",
       "source_count": 1,
       "sources": [
@@ -16,7 +25,16 @@
       "weight": 9
     },
     {
-      "ip": "104.19.219.132",
+      "ip": "104.17.91.118",
+      "colo": "MSP",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "104.18.173.211",
       "colo": "ORD",
       "source_count": 1,
       "sources": [
@@ -25,25 +43,16 @@
       "weight": 9
     },
     {
-      "ip": "104.19.30.226",
-      "colo": "ORD",
+      "ip": "104.194.134.81",
+      "colo": "AMS",
       "source_count": 1,
       "sources": [
-        "cfyes"
+        "cmliu"
       ],
       "weight": 9
     },
     {
-      "ip": "104.19.48.28",
-      "colo": "ORD",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "159.195.193.40",
+      "ip": "132.226.197.103",
       "colo": "FRA",
       "source_count": 1,
       "sources": [
@@ -52,8 +61,26 @@
       "weight": 9
     },
     {
-      "ip": "162.159.128.146",
-      "colo": "ORD",
+      "ip": "149.248.19.213",
+      "colo": "LAX",
+      "source_count": 1,
+      "sources": [
+        "cmliu"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "152.53.111.168",
+      "colo": "VIE",
+      "source_count": 1,
+      "sources": [
+        "cmliu"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "162.159.137.10",
+      "colo": "MSP",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -61,35 +88,8 @@
       "weight": 9
     },
     {
-      "ip": "172.67.186.165",
-      "colo": "ORD",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "172.67.189.11",
-      "colo": "ORD",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "198.41.208.251",
-      "colo": "ORD",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "198.41.209.17",
-      "colo": "ORD",
+      "ip": "172.64.79.56",
+      "colo": "DFW",
       "source_count": 1,
       "sources": [
         "cfyes"
