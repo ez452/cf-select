@@ -1,13 +1,13 @@
 {
   "version": "v2",
-  "updated": "2026-12-16 13:06:11 CST",
-  "candidates": 67,
+  "updated": "2026-12-16 18:16:00 CST",
+  "candidates": 70,
   "tested": 60,
-  "verified": 53,
-  "unverified": 7,
+  "verified": 52,
+  "unverified": 8,
   "top": [
     {
-      "ip": "104.16.64.177",
+      "ip": "104.16.152.79",
       "colo": "ORD",
       "source_count": 1,
       "sources": [
@@ -16,7 +16,7 @@
       "weight": 9
     },
     {
-      "ip": "104.18.206.203",
+      "ip": "104.19.219.132",
       "colo": "ORD",
       "source_count": 1,
       "sources": [
@@ -25,7 +25,7 @@
       "weight": 9
     },
     {
-      "ip": "104.19.134.222",
+      "ip": "104.19.30.226",
       "colo": "ORD",
       "source_count": 1,
       "sources": [
@@ -34,7 +34,7 @@
       "weight": 9
     },
     {
-      "ip": "104.19.72.42",
+      "ip": "104.19.48.28",
       "colo": "ORD",
       "source_count": 1,
       "sources": [
@@ -43,7 +43,16 @@
       "weight": 9
     },
     {
-      "ip": "162.159.240.184",
+      "ip": "159.195.193.40",
+      "colo": "FRA",
+      "source_count": 1,
+      "sources": [
+        "cmliu"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "162.159.128.146",
       "colo": "ORD",
       "source_count": 1,
       "sources": [
@@ -52,7 +61,7 @@
       "weight": 9
     },
     {
-      "ip": "198.41.208.137",
+      "ip": "172.67.186.165",
       "colo": "ORD",
       "source_count": 1,
       "sources": [
@@ -61,7 +70,7 @@
       "weight": 9
     },
     {
-      "ip": "198.41.208.168",
+      "ip": "172.67.189.11",
       "colo": "ORD",
       "source_count": 1,
       "sources": [
@@ -70,7 +79,7 @@
       "weight": 9
     },
     {
-      "ip": "198.41.209.148",
+      "ip": "198.41.208.251",
       "colo": "ORD",
       "source_count": 1,
       "sources": [
@@ -79,16 +88,7 @@
       "weight": 9
     },
     {
-      "ip": "198.41.209.219",
-      "colo": "ORD",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "198.41.209.92",
+      "ip": "198.41.209.17",
       "colo": "ORD",
       "source_count": 1,
       "sources": [
