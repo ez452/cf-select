@@ -1,14 +1,14 @@
 {
   "version": "v2",
-  "updated": "2026-12-16 23:31:08 CST",
-  "candidates": 72,
+  "updated": "2026-12-17 04:22:03 CST",
+  "candidates": 61,
   "tested": 60,
   "verified": 53,
   "unverified": 7,
   "top": [
     {
-      "ip": "104.16.3.133",
-      "colo": "MSP",
+      "ip": "104.16.245.128",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -16,8 +16,8 @@
       "weight": 9
     },
     {
-      "ip": "104.17.135.112",
-      "colo": "ORD",
+      "ip": "104.19.209.97",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -25,8 +25,8 @@
       "weight": 9
     },
     {
-      "ip": "104.17.91.118",
-      "colo": "MSP",
+      "ip": "104.19.99.155",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -34,8 +34,8 @@
       "weight": 9
     },
     {
-      "ip": "104.18.173.211",
-      "colo": "ORD",
+      "ip": "141.101.115.196",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -43,7 +43,25 @@
       "weight": 9
     },
     {
-      "ip": "104.194.134.81",
+      "ip": "160.251.209.140",
+      "colo": "FUK",
+      "source_count": 1,
+      "sources": [
+        "cmliu"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "172.64.66.61",
+      "colo": "SEA",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "185.230.67.133",
       "colo": "AMS",
       "source_count": 1,
       "sources": [
@@ -52,35 +70,8 @@
       "weight": 9
     },
     {
-      "ip": "132.226.197.103",
-      "colo": "FRA",
-      "source_count": 1,
-      "sources": [
-        "cmliu"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "149.248.19.213",
-      "colo": "LAX",
-      "source_count": 1,
-      "sources": [
-        "cmliu"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "152.53.111.168",
-      "colo": "VIE",
-      "source_count": 1,
-      "sources": [
-        "cmliu"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "162.159.137.10",
-      "colo": "MSP",
+      "ip": "198.41.208.107",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -88,8 +79,17 @@
       "weight": 9
     },
     {
-      "ip": "172.64.79.56",
-      "colo": "DFW",
+      "ip": "198.41.208.153",
+      "colo": "PDX",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "198.41.208.71",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
