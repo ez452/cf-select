@@ -1,50 +1,14 @@
 {
   "version": "v2",
-  "updated": "2026-12-18 10:37:17 CST",
-  "candidates": 63,
+  "updated": "2026-12-18 18:42:11 CST",
+  "candidates": 68,
   "tested": 60,
-  "verified": 52,
-  "unverified": 8,
+  "verified": 45,
+  "unverified": 15,
   "top": [
     {
-      "ip": "104.18.141.102",
-      "colo": "IAD",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "104.19.120.138",
-      "colo": "IAD",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "104.19.223.229",
-      "colo": "IAD",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "104.21.230.224",
-      "colo": "IAD",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "162.243.115.22",
-      "colo": "EWR",
+      "ip": "104.168.152.245",
+      "colo": "SEA",
       "source_count": 1,
       "sources": [
         "cmliu"
@@ -52,8 +16,8 @@
       "weight": 9
     },
     {
-      "ip": "198.41.208.175",
-      "colo": "IAD",
+      "ip": "104.17.169.110",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -61,8 +25,8 @@
       "weight": 9
     },
     {
-      "ip": "198.41.208.241",
-      "colo": "IAD",
+      "ip": "104.17.187.225",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -70,8 +34,8 @@
       "weight": 9
     },
     {
-      "ip": "198.41.209.253",
-      "colo": "IAD",
+      "ip": "104.17.93.221",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -79,8 +43,8 @@
       "weight": 9
     },
     {
-      "ip": "198.41.209.60",
-      "colo": "IAD",
+      "ip": "104.18.111.71",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -88,8 +52,44 @@
       "weight": 9
     },
     {
-      "ip": "198.41.209.76",
-      "colo": "IAD",
+      "ip": "104.20.1.251",
+      "colo": "PDX",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "139.162.70.21",
+      "colo": "NRT",
+      "source_count": 1,
+      "sources": [
+        "cmliu"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "198.41.208.132",
+      "colo": "PDX",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "198.41.208.170",
+      "colo": "PDX",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "198.41.208.227",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
