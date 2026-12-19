@@ -1,14 +1,14 @@
 {
   "version": "v2",
-  "updated": "2026-12-19 00:51:06 CST",
-  "candidates": 62,
+  "updated": "2026-12-19 10:29:44 CST",
+  "candidates": 75,
   "tested": 60,
-  "verified": 51,
-  "unverified": 9,
+  "verified": 49,
+  "unverified": 11,
   "top": [
     {
-      "ip": "104.16.230.186",
-      "colo": "SJC",
+      "ip": "104.16.160.73",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -16,8 +16,8 @@
       "weight": 9
     },
     {
-      "ip": "104.17.77.251",
-      "colo": "SJC",
+      "ip": "104.17.83.85",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -25,8 +25,8 @@
       "weight": 9
     },
     {
-      "ip": "104.17.92.112",
-      "colo": "SJC",
+      "ip": "104.18.174.86",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -34,8 +34,8 @@
       "weight": 9
     },
     {
-      "ip": "104.18.180.199",
-      "colo": "SJC",
+      "ip": "104.18.28.95",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -43,8 +43,8 @@
       "weight": 9
     },
     {
-      "ip": "104.18.244.240",
-      "colo": "SJC",
+      "ip": "104.19.66.38",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -52,26 +52,8 @@
       "weight": 9
     },
     {
-      "ip": "162.159.128.75",
-      "colo": "SJC",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "162.159.134.143",
-      "colo": "SJC",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "185.253.44.97",
-      "colo": "VIE",
+      "ip": "146.19.213.60",
+      "colo": "OTP",
       "source_count": 1,
       "sources": [
         "cmliu"
@@ -79,8 +61,26 @@
       "weight": 9
     },
     {
-      "ip": "198.41.208.203",
-      "colo": "SJC",
+      "ip": "149.28.71.115",
+      "colo": "LAX",
+      "source_count": 1,
+      "sources": [
+        "cmliu"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "178.253.31.60",
+      "colo": "AMS",
+      "source_count": 1,
+      "sources": [
+        "cmliu"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "198.41.208.157",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -88,8 +88,8 @@
       "weight": 9
     },
     {
-      "ip": "198.41.208.36",
-      "colo": "SJC",
+      "ip": "198.41.208.252",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
