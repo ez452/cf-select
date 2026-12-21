@@ -1,14 +1,14 @@
 {
   "version": "v2",
-  "updated": "2026-12-21 10:29:34 CST",
-  "candidates": 81,
+  "updated": "2026-12-21 20:08:11 CST",
+  "candidates": 73,
   "tested": 60,
-  "verified": 47,
-  "unverified": 13,
+  "verified": 52,
+  "unverified": 8,
   "top": [
     {
-      "ip": "104.16.29.215",
-      "colo": "MSP",
+      "ip": "104.16.136.3",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -16,8 +16,44 @@
       "weight": 9
     },
     {
-      "ip": "104.168.152.245",
-      "colo": "SEA",
+      "ip": "104.16.161.253",
+      "colo": "IAD",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "104.17.33.212",
+      "colo": "IAD",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "104.17.70.26",
+      "colo": "IAD",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "104.18.238.45",
+      "colo": "IAD",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "138.124.118.160",
+      "colo": "HEL",
       "source_count": 1,
       "sources": [
         "cmliu"
@@ -25,8 +61,17 @@
       "weight": 9
     },
     {
-      "ip": "104.18.15.232",
-      "colo": "MSP",
+      "ip": "156.226.175.115",
+      "colo": "FRA",
+      "source_count": 1,
+      "sources": [
+        "cmliu"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "162.159.128.243",
+      "colo": "IAD",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -34,16 +79,7 @@
       "weight": 9
     },
     {
-      "ip": "104.19.164.10",
-      "colo": "MSP",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "162.159.160.65",
+      "ip": "162.159.160.248",
       "colo": "DUB",
       "source_count": 1,
       "sources": [
@@ -52,47 +88,11 @@
       "weight": 9
     },
     {
-      "ip": "168.138.52.221",
-      "colo": "KIX",
+      "ip": "185.103.255.245",
+      "colo": "AMS",
       "source_count": 1,
       "sources": [
         "cmliu"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "168.222.0.251",
-      "colo": "SLC",
-      "source_count": 1,
-      "sources": [
-        "cmliu"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "170.101.106.144",
-      "colo": "LHR",
-      "source_count": 1,
-      "sources": [
-        "cmliu"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "170.39.227.181",
-      "colo": "SEA",
-      "source_count": 1,
-      "sources": [
-        "cmliu"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "172.64.78.147",
-      "colo": "DFW",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
       ],
       "weight": 9
     }
