@@ -1,14 +1,14 @@
 {
   "version": "v2",
-  "updated": "2026-12-24 19:47:56 CST",
-  "candidates": 73,
+  "updated": "2026-12-25 01:50:55 CST",
+  "candidates": 74,
   "tested": 60,
   "verified": 51,
   "unverified": 9,
   "top": [
     {
-      "ip": "104.16.1.211",
-      "colo": "MSP",
+      "ip": "104.16.0.196",
+      "colo": "SEA",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -17,7 +17,7 @@
     },
     {
       "ip": "104.16.227.6",
-      "colo": "MSP",
+      "colo": "SEA",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -26,7 +26,7 @@
     },
     {
       "ip": "104.19.186.234",
-      "colo": "MSP",
+      "colo": "SEA",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -35,7 +35,7 @@
     },
     {
       "ip": "104.21.232.252",
-      "colo": "MSP",
+      "colo": "SEA",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -43,8 +43,8 @@
       "weight": 9
     },
     {
-      "ip": "142.93.97.208",
-      "colo": "FRA",
+      "ip": "132.226.5.163",
+      "colo": "NRT",
       "source_count": 1,
       "sources": [
         "cmliu"
@@ -52,8 +52,8 @@
       "weight": 9
     },
     {
-      "ip": "149.28.159.87",
-      "colo": "SIN",
+      "ip": "144.124.245.51",
+      "colo": "AMS",
       "source_count": 1,
       "sources": [
         "cmliu"
@@ -61,17 +61,8 @@
       "weight": 9
     },
     {
-      "ip": "157.180.40.120",
-      "colo": "HEL",
-      "source_count": 1,
-      "sources": [
-        "cmliu"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "162.159.138.87",
-      "colo": "MSP",
+      "ip": "162.159.160.33",
+      "colo": "DUB",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -80,7 +71,7 @@
     },
     {
       "ip": "162.159.246.51",
-      "colo": "ORD",
+      "colo": "SEA",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -88,11 +79,20 @@
       "weight": 9
     },
     {
-      "ip": "178.105.98.1",
-      "colo": "FRA",
+      "ip": "172.232.232.163",
+      "colo": "LAX",
       "source_count": 1,
       "sources": [
         "cmliu"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "198.41.208.179",
+      "colo": "SEA",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
       ],
       "weight": 9
     }
