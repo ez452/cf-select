@@ -1,14 +1,14 @@
 {
   "version": "v2",
-  "updated": "2026-12-25 19:41:45 CST",
-  "candidates": 77,
+  "updated": "2026-12-26 01:52:14 CST",
+  "candidates": 70,
   "tested": 60,
-  "verified": 50,
-  "unverified": 10,
+  "verified": 51,
+  "unverified": 9,
   "top": [
     {
-      "ip": "104.16.165.125",
-      "colo": "SEA",
+      "ip": "104.16.232.150",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -16,8 +16,8 @@
       "weight": 9
     },
     {
-      "ip": "104.17.86.60",
-      "colo": "SEA",
+      "ip": "104.16.30.152",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -25,8 +25,8 @@
       "weight": 9
     },
     {
-      "ip": "104.18.233.153",
-      "colo": "SEA",
+      "ip": "104.18.16.253",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -34,8 +34,8 @@
       "weight": 9
     },
     {
-      "ip": "104.19.20.150",
-      "colo": "SEA",
+      "ip": "104.19.112.223",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -43,8 +43,8 @@
       "weight": 9
     },
     {
-      "ip": "104.19.42.34",
-      "colo": "SEA",
+      "ip": "104.19.126.211",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -52,8 +52,8 @@
       "weight": 9
     },
     {
-      "ip": "141.101.113.10",
-      "colo": "SEA",
+      "ip": "162.159.135.110",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -61,8 +61,8 @@
       "weight": 9
     },
     {
-      "ip": "152.42.174.94",
-      "colo": "SIN",
+      "ip": "178.104.145.65",
+      "colo": "CDG",
       "source_count": 1,
       "sources": [
         "cmliu"
@@ -70,8 +70,8 @@
       "weight": 9
     },
     {
-      "ip": "162.159.160.96",
-      "colo": "DUB",
+      "ip": "198.41.208.143",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -79,8 +79,8 @@
       "weight": 9
     },
     {
-      "ip": "162.159.236.194",
-      "colo": "SEA",
+      "ip": "198.41.208.203",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -88,8 +88,8 @@
       "weight": 9
     },
     {
-      "ip": "172.64.67.117",
-      "colo": "SEA",
+      "ip": "198.41.208.218",
+      "colo": "PDX",
       "source_count": 1,
       "sources": [
         "cfyes"
