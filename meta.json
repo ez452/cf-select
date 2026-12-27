@@ -1,14 +1,14 @@
 {
   "version": "v2",
-  "updated": "2026-12-27 10:44:26 CST",
-  "candidates": 67,
+  "updated": "2026-12-27 19:19:59 CST",
+  "candidates": 71,
   "tested": 60,
-  "verified": 53,
-  "unverified": 7,
+  "verified": 49,
+  "unverified": 11,
   "top": [
     {
-      "ip": "104.16.90.237",
-      "colo": "MSP",
+      "ip": "104.16.98.71",
+      "colo": "YUL",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -16,8 +16,8 @@
       "weight": 9
     },
     {
-      "ip": "104.17.6.250",
-      "colo": "MSP",
+      "ip": "104.18.106.96",
+      "colo": "YUL",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -25,8 +25,8 @@
       "weight": 9
     },
     {
-      "ip": "104.18.117.0",
-      "colo": "MSP",
+      "ip": "104.18.162.204",
+      "colo": "YUL",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -34,8 +34,8 @@
       "weight": 9
     },
     {
-      "ip": "104.18.230.227",
-      "colo": "MSP",
+      "ip": "104.19.52.4",
+      "colo": "YUL",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -43,17 +43,26 @@
       "weight": 9
     },
     {
-      "ip": "104.19.198.254",
-      "colo": "MSP",
+      "ip": "108.61.0.242",
+      "colo": "EWR",
       "source_count": 1,
       "sources": [
-        "cfyes"
+        "cmliu"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "138.124.110.110",
+      "colo": "HEL",
+      "source_count": 1,
+      "sources": [
+        "cmliu"
       ],
       "weight": 9
     },
     {
       "ip": "141.101.113.10",
-      "colo": "MSP",
+      "colo": "YYZ",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -61,34 +70,25 @@
       "weight": 9
     },
     {
-      "ip": "142.93.128.40",
-      "colo": "AMS",
+      "ip": "162.159.130.204",
+      "colo": "YUL",
       "source_count": 1,
       "sources": [
-        "cmliu"
+        "cfyes"
       ],
       "weight": 9
     },
     {
-      "ip": "152.42.247.235",
-      "colo": "SIN",
+      "ip": "162.159.152.246",
+      "colo": "YUL",
       "source_count": 1,
       "sources": [
-        "cmliu"
+        "cfyes"
       ],
       "weight": 9
     },
     {
-      "ip": "159.69.48.209",
-      "colo": "FRA",
-      "source_count": 1,
-      "sources": [
-        "cmliu"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "162.159.160.169",
+      "ip": "162.159.160.192",
       "colo": "DUB",
       "source_count": 1,
       "sources": [
