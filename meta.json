@@ -1,14 +1,14 @@
 {
   "version": "v2",
-  "updated": "2026-12-29 05:36:20 CST",
-  "candidates": 77,
+  "updated": "2026-12-29 12:48:55 CST",
+  "candidates": 75,
   "tested": 60,
-  "verified": 49,
-  "unverified": 11,
+  "verified": 51,
+  "unverified": 9,
   "top": [
     {
       "ip": "104.17.139.126",
-      "colo": "IAD",
+      "colo": "LAX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -17,7 +17,7 @@
     },
     {
       "ip": "104.18.15.153",
-      "colo": "IAD",
+      "colo": "LAX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -26,7 +26,7 @@
     },
     {
       "ip": "104.18.74.125",
-      "colo": "IAD",
+      "colo": "LAX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -35,7 +35,7 @@
     },
     {
       "ip": "104.19.145.192",
-      "colo": "IAD",
+      "colo": "LAX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -44,7 +44,7 @@
     },
     {
       "ip": "104.19.61.59",
-      "colo": "IAD",
+      "colo": "LAX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -52,17 +52,8 @@
       "weight": 9
     },
     {
-      "ip": "138.124.25.223",
-      "colo": "HEL",
-      "source_count": 1,
-      "sources": [
-        "cmliu"
-      ],
-      "weight": 9
-    },
-    {
       "ip": "141.101.113.10",
-      "colo": "IAD",
+      "colo": "LAX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -71,7 +62,7 @@
     },
     {
       "ip": "162.159.236.194",
-      "colo": "IAD",
+      "colo": "LAX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -80,7 +71,7 @@
     },
     {
       "ip": "172.64.67.117",
-      "colo": "IAD",
+      "colo": "LAX",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -89,7 +80,16 @@
     },
     {
       "ip": "172.64.83.52",
-      "colo": "IAD",
+      "colo": "LAX",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "172.67.251.117",
+      "colo": "LAX",
       "source_count": 1,
       "sources": [
         "cfyes"
