@@ -1,14 +1,14 @@
 {
   "version": "v2",
-  "updated": "2026-12-29 12:48:55 CST",
-  "candidates": 75,
+  "updated": "2026-12-29 20:54:34 CST",
+  "candidates": 66,
   "tested": 60,
-  "verified": 51,
-  "unverified": 9,
+  "verified": 54,
+  "unverified": 6,
   "top": [
     {
       "ip": "104.17.139.126",
-      "colo": "LAX",
+      "colo": "DFW",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -17,7 +17,7 @@
     },
     {
       "ip": "104.18.15.153",
-      "colo": "LAX",
+      "colo": "DFW",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -26,7 +26,7 @@
     },
     {
       "ip": "104.18.74.125",
-      "colo": "LAX",
+      "colo": "DFW",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -35,7 +35,7 @@
     },
     {
       "ip": "104.19.145.192",
-      "colo": "LAX",
+      "colo": "DFW",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -44,7 +44,7 @@
     },
     {
       "ip": "104.19.61.59",
-      "colo": "LAX",
+      "colo": "DFW",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -53,7 +53,7 @@
     },
     {
       "ip": "141.101.113.10",
-      "colo": "LAX",
+      "colo": "DFW",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -62,7 +62,7 @@
     },
     {
       "ip": "162.159.236.194",
-      "colo": "LAX",
+      "colo": "DFW",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -70,8 +70,17 @@
       "weight": 9
     },
     {
+      "ip": "168.138.46.67",
+      "colo": "KIX",
+      "source_count": 1,
+      "sources": [
+        "cmliu"
+      ],
+      "weight": 9
+    },
+    {
       "ip": "172.64.67.117",
-      "colo": "LAX",
+      "colo": "DFW",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -80,16 +89,7 @@
     },
     {
       "ip": "172.64.83.52",
-      "colo": "LAX",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "172.67.251.117",
-      "colo": "LAX",
+      "colo": "DFW",
       "source_count": 1,
       "sources": [
         "cfyes"
