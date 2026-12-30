@@ -1,14 +1,14 @@
 {
   "version": "v2",
-  "updated": "2026-12-30 02:57:36 CST",
-  "candidates": 71,
+  "updated": "2026-12-30 11:39:46 CST",
+  "candidates": 74,
   "tested": 60,
-  "verified": 50,
-  "unverified": 10,
+  "verified": 49,
+  "unverified": 11,
   "top": [
     {
-      "ip": "103.11.76.116",
-      "colo": "LAX",
+      "ip": "103.43.75.82",
+      "colo": "SYD",
       "source_count": 1,
       "sources": [
         "cmliu"
@@ -17,7 +17,7 @@
     },
     {
       "ip": "104.17.139.126",
-      "colo": "IAD",
+      "colo": "SEA",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -26,7 +26,7 @@
     },
     {
       "ip": "104.18.15.153",
-      "colo": "IAD",
+      "colo": "SEA",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -35,7 +35,7 @@
     },
     {
       "ip": "104.18.74.125",
-      "colo": "IAD",
+      "colo": "SEA",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -44,7 +44,7 @@
     },
     {
       "ip": "104.19.145.192",
-      "colo": "IAD",
+      "colo": "SEA",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -53,7 +53,7 @@
     },
     {
       "ip": "104.19.61.59",
-      "colo": "IAD",
+      "colo": "SEA",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -62,7 +62,7 @@
     },
     {
       "ip": "141.101.113.10",
-      "colo": "IAD",
+      "colo": "SEA",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -70,8 +70,17 @@
       "weight": 9
     },
     {
-      "ip": "159.195.31.159",
-      "colo": "FRA",
+      "ip": "144.225.130.58",
+      "colo": "LAX",
+      "source_count": 1,
+      "sources": [
+        "cmliu"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "146.185.171.211",
+      "colo": "AMS",
       "source_count": 1,
       "sources": [
         "cmliu"
@@ -80,16 +89,7 @@
     },
     {
       "ip": "162.159.236.194",
-      "colo": "IAD",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "172.64.67.117",
-      "colo": "IAD",
+      "colo": "SEA",
       "source_count": 1,
       "sources": [
         "cfyes"
