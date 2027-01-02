@@ -1,23 +1,14 @@
 {
   "version": "v2",
-  "updated": "2027-01-02 11:37:43 CST",
-  "candidates": 80,
+  "updated": "2027-01-02 19:39:42 CST",
+  "candidates": 70,
   "tested": 60,
-  "verified": 48,
-  "unverified": 12,
+  "verified": 50,
+  "unverified": 10,
   "top": [
     {
-      "ip": "103.53.81.197",
-      "colo": "NRT",
-      "source_count": 1,
-      "sources": [
-        "cmliu"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "104.17.104.18",
-      "colo": "LAX",
+      "ip": "104.16.7.95",
+      "colo": "MSP",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -25,8 +16,8 @@
       "weight": 9
     },
     {
-      "ip": "104.18.13.252",
-      "colo": "LAX",
+      "ip": "104.18.233.58",
+      "colo": "MSP",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -34,53 +25,17 @@
       "weight": 9
     },
     {
-      "ip": "104.18.71.143",
-      "colo": "LAX",
+      "ip": "104.19.169.8",
+      "colo": "MSP",
       "source_count": 1,
       "sources": [
         "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "104.19.134.58",
-      "colo": "LAX",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "104.19.4.112",
-      "colo": "LAX",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "141.101.113.10",
-      "colo": "LAX",
-      "source_count": 1,
-      "sources": [
-        "cfyes"
-      ],
-      "weight": 9
-    },
-    {
-      "ip": "152.53.137.18",
-      "colo": "FRA",
-      "source_count": 1,
-      "sources": [
-        "cmliu"
       ],
       "weight": 9
     },
     {
       "ip": "162.159.128.150",
-      "colo": "LAX",
+      "colo": "MSP",
       "source_count": 1,
       "sources": [
         "cfyes"
@@ -88,8 +43,53 @@
       "weight": 9
     },
     {
-      "ip": "162.159.236.194",
-      "colo": "LAX",
+      "ip": "162.159.236.24",
+      "colo": "MSP",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "172.64.81.205",
+      "colo": "MSP",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "198.41.208.195",
+      "colo": "MSP",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "198.41.209.161",
+      "colo": "MSP",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "198.41.209.213",
+      "colo": "MSP",
+      "source_count": 1,
+      "sources": [
+        "cfyes"
+      ],
+      "weight": 9
+    },
+    {
+      "ip": "198.41.209.95",
+      "colo": "MSP",
       "source_count": 1,
       "sources": [
         "cfyes"
